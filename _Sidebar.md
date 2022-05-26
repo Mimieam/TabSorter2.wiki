@@ -1,7 +1,6 @@
 
 **Introduction**
 
-
 **Functionalities**
   + Basics
     - Sort
@@ -31,7 +30,6 @@
     - remember_me
 
 **Roadmap**
-
 
 **Permissions**
 
